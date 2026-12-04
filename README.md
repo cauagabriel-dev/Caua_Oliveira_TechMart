@@ -18,6 +18,7 @@ Projeto completo de modelagem, manipulação, automação, segurança e conting�
 | `02_sprint2_dml_dql.sql` | Sprint 2 | Carga inicial de dados (DML) e 10 consultas analíticas/gerenciais com `JOIN`, `CTE` e subqueries (DQL). |
 | `03_sprint3_automacao_dcl.sql` | Sprint 3 | Stored Procedure, Function, Triggers de estoque/faturamento e controle de acesso de usuários (DCL). |
 | `backup_db_techmart_full.sql` | Sprint 3 | Dump completo da estrutura, dados, rotinas e gatilhos para recuperação de desastres. |
+| [`evidencias/`](evidencias/) | Sprint 3 | Prints comprobatórios dos testes de trava, fidelidade, triggers e backup/restore. |
 
 ---
 

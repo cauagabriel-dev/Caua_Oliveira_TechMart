@@ -1,7 +1,6 @@
 # 🛒 TechMart Corporate Systems (`db_techmart`)
 
-![MySQL](https://shields.io)
-![Status](https://shields.io)
+> **SGBD:** `MySQL 8.0+` &nbsp;|&nbsp; **Status:** ✅ `Homologado` &nbsp;|&nbsp; **Modelo:** `Relacional (DDL, DML, DQL, DCL)`
 
 Projeto completo de modelagem, manipulação, automação, segurança e contingência de Banco de Dados Relacional desenvolvido para homologação técnica.
 
